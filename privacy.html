@@ -30,7 +30,7 @@
   <!-- PAGE HERO -->
   <section class="page-hero">
     <h1>Privacy Policy</h1>
-    <p>Last updated: February 2026</p>
+    <p>Last updated: November 30, 2026</p>
   </section>
 
   <!-- CONTENT -->
@@ -53,13 +53,13 @@
     <h3>1.2 Data We Do NOT Collect</h3>
     <ul>
       <li>We do not collect personal information such as your name, email address, or phone number</li>
-      <li>We do not track your location beyond what you optionally allow for weather features</li>
+      <li>We do not track your location; it is used only when you open the weather feature (see 1.3)</li>
       <li>We do not collect analytics, usage data, or behavioral information</li>
       <li>We do not use any third-party analytics or advertising SDKs</li>
     </ul>
 
     <h3>1.3 Location Data</h3>
-    <p>If you enable the weather feature, Rootling requests access to your approximate location <strong>solely</strong> to fetch local weather data from Apple's WeatherKit service. Your location is never stored, transmitted to our servers, or shared with third parties.</p>
+    <p>If you use the weather feature, Rootling asks for access to your location (approximate, about 1 km accuracy) <strong>solely</strong> to show local weather. When you open the weather screen, these coordinates are sent to Apple's WeatherKit service to fetch the forecast, and to Apple's location service to look up the place name shown with it. Apple processes this under its own privacy policy. Rootling does not store your location, and it is never sent to us (we run no servers) or shared with anyone other than Apple for these two lookups. You can revoke location access at any time in iOS Settings.</p>
 
     <h3>1.4 Photo Library Access</h3>
     <p>Rootling requests access to your photo library only when you choose to add photos to a propagation entry. Photos are stored locally on your device (and optionally in iCloud). We never access, upload, or share your photos.</p>
@@ -79,7 +79,8 @@
     <h2>4. Third-Party Services</h2>
     <p>Rootling integrates with the following Apple services only:</p>
     <ul>
-      <li><strong>Apple WeatherKit</strong> — for local weather data (optional)</li>
+      <li><strong>Apple WeatherKit</strong> — for local weather data (optional; receives your approximate location when you use the weather feature)</li>
+      <li><strong>Apple Core Location geocoding</strong> — to show the place name for the weather (optional; receives the same approximate location)</li>
       <li><strong>Apple CloudKit / iCloud</strong> — for data sync (optional)</li>
       <li><strong>Apple StoreKit 2</strong> — for in-app purchases</li>
       <li><strong>Apple WidgetKit</strong> — for the Home Screen widget (uses App Groups to share data locally)</li>
@@ -104,7 +105,7 @@
     <h2>8. Your Rights</h2>
     <p>You have full control over your data at all times. You can:</p>
     <ul>
-      <li>Export your data within the app</li>
+      <li>Export your data within the app (PDF &amp; CSV export is a Premium feature)</li>
       <li>Delete individual entries or all data</li>
       <li>Disable iCloud sync at any time</li>
       <li>Revoke location or photo permissions via iOS Settings</li>
