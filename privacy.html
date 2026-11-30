@@ -46,7 +46,7 @@
       <li><strong>Propagation entries</strong> — plant name, species, method, dates, status, and notes</li>
       <li><strong>Photos</strong> — images you take or import for your propagation journal</li>
       <li><strong>Growth measurements</strong> — journal entries with notes, photos, and date stamps</li>
-      <li><strong>Reminders</strong> — custom notification schedules you set</li>
+      <li><strong>Reminders</strong> — notifications you set yourself in the calendar or for a plant, plus, from version 1.3.5, the optional progress photo reminder if you switch it on in Settings (off by default)</li>
     </ul>
     <p>All of this data is stored <strong>locally on your device</strong> and, if you opt in, synced via <strong>Apple iCloud</strong>.</p>
 
@@ -59,10 +59,10 @@
     </ul>
 
     <h3>1.3 Location Data</h3>
-    <p>If you use the weather feature, Rootling asks for access to your location (approximate, about 1 km accuracy) <strong>solely</strong> to show local weather. When you open the weather screen, these coordinates are sent to Apple's WeatherKit service to fetch the forecast, and to Apple's location service to look up the place name shown with it. Apple processes this under its own privacy policy. Rootling does not store your location, and it is never sent to us (we run no servers) or shared with anyone other than Apple for these two lookups. You can revoke location access at any time in iOS Settings.</p>
+    <p>If you use the weather feature, Rootling asks for access to your location <strong>solely</strong> to show the current weather and the name of your town, and to base propagation tips on them. Rootling requests approximate location (about 1 km accuracy), and from version 1.3.5 it also rounds the coordinates to two decimal places (about 1 km) before anything leaves your device. When you open the weather screen, these coordinates are sent to Apple's WeatherKit service to fetch the forecast, and to Apple's location service to look up the place name shown with it. Apple processes this under its own privacy policy. Rootling does not store your location, and it is never sent to us (we run no servers) or shared with anyone other than Apple for these two lookups. You can revoke location access at any time in iOS Settings.</p>
 
     <h3>1.4 Photo Library Access</h3>
-    <p>Rootling requests access to your photo library only when you choose to add photos to a propagation entry. Photos are stored locally on your device (and optionally in iCloud). We never access, upload, or share your photos.</p>
+    <p>Rootling does not ask for access to your whole photo library. You add pictures through the system photo picker, which hands Rootling only the photos you select. Saving a time-lapse video or an export to Photos asks for permission to add items only. Photos you add are stored in the app on your device and, if you turn on iCloud Sync (Premium), in your private iCloud database. We never receive, upload to our own servers, or share your photos (we run no servers).</p>
 
     <h2>2. iCloud Sync</h2>
     <p>If you enable iCloud sync in Settings, your propagation data is synced across your devices using <strong>Apple's CloudKit</strong> framework. This data is:</p>
@@ -79,7 +79,7 @@
     <h2>4. Third-Party Services</h2>
     <p>Rootling integrates with the following Apple services only:</p>
     <ul>
-      <li><strong>Apple WeatherKit</strong> — for local weather data (optional; receives your approximate location when you use the weather feature)</li>
+      <li><strong>Apple WeatherKit</strong> — for local weather data (optional; receives your approximate location, from version 1.3.5 rounded to about 1 km, when you use the weather feature)</li>
       <li><strong>Apple Core Location geocoding</strong> — to show the place name for the weather (optional; receives the same approximate location)</li>
       <li><strong>Apple CloudKit / iCloud</strong> — for data sync (optional)</li>
       <li><strong>Apple StoreKit 2</strong> — for in-app purchases</li>
