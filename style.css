@@ -13,8 +13,8 @@
   --shadow: 0 24px 70px rgba(17, 55, 34, 0.13);
   --radius: 22px;
   --radius-lg: 38px;
-  --display: "Manrope", sans-serif;
-  --body: "Manrope", sans-serif;
+  --display: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --body: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 * {
